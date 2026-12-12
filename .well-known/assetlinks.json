@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.vrcmstudios.vrcm",
+      "sha256_cert_fingerprints": [
+        "38:D7:BA:ED:43:26:59:19:31:29:2B:75:A5:AD:18:13:B1:72:28:B2:B2:5C:46:8F:4F:07:25:56:60:49:FB:37"
+      ]
+    }
+  }
+]
